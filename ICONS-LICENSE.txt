@@ -1,0 +1,2 @@
+Line icons are from Lucide v0.544.0, ISC License (permissive, equivalent to MIT).
+https://lucide.dev  https://github.com/lucide-icons/lucide
